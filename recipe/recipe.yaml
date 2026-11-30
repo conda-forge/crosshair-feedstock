@@ -1,5 +1,5 @@
 context:
-  version: "0.0.114"
+  version: "0.0.115"
 
 package:
   name: crosshair
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/crosshair_tool/crosshair_tool-${{ version }}.tar.gz
-  sha256: 619eb3271984d1ba30b91373870dc96c2121c81e8e6f384ea1df8c9c37c6e9f5
+  sha256: d1f9ded8807775ea429fea3e2c62303192d4b64a5e3ed978ccef86e0a92b4d00
 
 build:
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
